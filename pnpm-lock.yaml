@@ -19,8 +19,8 @@ importers:
         specifier: ^29.0.0
         version: 29.0.0(@typescript-eslint/eslint-plugin@8.72.0(@typescript-eslint/parser@8.72.0(eslint@10.17.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/parser@8.72.0(eslint@10.17.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(supports-color@10.2.2))(prettier@3.10.3)(react-dom@19.2.8(react@18.3.1))(react@18.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       '@wordpress/prettier-config':
-        specifier: ^5.3.0
-        version: 5.3.0(prettier@3.10.3)
+        specifier: ^5.4.1
+        version: 5.4.1(prettier@3.10.3)
       '@wordpress/stylelint-config':
         specifier: ^24.3.0
         version: 24.3.0(postcss@8.5.35)(react-dom@19.2.8(react@18.3.1))(react@18.3.1)(stylelint-scss@6.14.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3)))(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))(vite@8.4.4)
@@ -795,8 +795,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@wordpress/prettier-config@5.3.0':
-    resolution: {integrity: sha512-nvc5CbecNYjzuh9fy2eL7phmwBmw3YVsb8tl5yCXw0k2+Uvcz+RKx0RQsGQZOU7OQ/73a/93i6fcKGKUOZFcVw==}
+  '@wordpress/prettier-config@5.4.1':
+    resolution: {integrity: sha512-Mu2mGFA4q7Zdj8a77CbzD7M7rK3uke+tMnOmK26Iyci2+fVsYA5Me3K6HF9E+Gd5B8qJ6QL5Ekf8ef9F10JCyQ==}
     engines: {node: '>=22.13.0'}
     peerDependencies:
       prettier: '>=3'
@@ -3237,7 +3237,7 @@ snapshots:
     dependencies:
       '@eslint/compat': 2.1.0(eslint@10.17.0(supports-color@10.2.2))
       '@vitest/eslint-plugin': 1.6.28(@typescript-eslint/eslint-plugin@8.72.0(@typescript-eslint/parser@8.72.0(eslint@10.17.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.17.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
-      '@wordpress/prettier-config': 5.3.0(prettier@3.10.3)
+      '@wordpress/prettier-config': 5.4.1(prettier@3.10.3)
       '@wordpress/theme': 5.1.0(react-dom@19.2.8(react@18.3.1))(react@18.3.1)
       cosmiconfig: 7.1.0
       eslint: 10.17.0(supports-color@10.2.2)
@@ -3301,7 +3301,7 @@ snapshots:
     dependencies:
       '@wordpress/i18n': 7.3.0
 
-  '@wordpress/prettier-config@5.3.0(prettier@3.10.3)':
+  '@wordpress/prettier-config@5.4.1(prettier@3.10.3)':
     dependencies:
       prettier: 3.10.3
 
