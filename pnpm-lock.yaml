@@ -12,8 +12,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource-variable/open-sans':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
     devDependencies:
       '@wordpress/eslint-plugin':
         specifier: ^29.0.0
@@ -232,8 +232,8 @@ packages:
   '@fontsource-variable/montserrat@5.3.1':
     resolution: {integrity: sha512-KlgXE1upHkZ4oVuzjI1RgIvHweICnltgti0Z5UA+Yq9bUuHb/1KL9NSeQlqNWLFNmvyfoeffak00DBmW1XfQRg==}
 
-  '@fontsource-variable/open-sans@5.3.1':
-    resolution: {integrity: sha512-RUh85+SXmZSgMMB6oNyjmGtJPPaaYOlgvgMGtty+W8XDvJ/Pq9b5Pdt2sdEkEP65kkRiaIFS/P49hHs4TQgj8w==}
+  '@fontsource-variable/open-sans@6.0.1':
+    resolution: {integrity: sha512-/460Wy3IsJn72DwYyDsS1hIJcY/AGMl9cen26JfbKZJ7R81rnK9V6ub6ebLcwGmjy6K+G6+ITfXeuGwlY+cnDQ==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -2816,7 +2816,7 @@ snapshots:
 
   '@fontsource-variable/montserrat@5.3.1': {}
 
-  '@fontsource-variable/open-sans@5.3.1': {}
+  '@fontsource-variable/open-sans@6.0.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
